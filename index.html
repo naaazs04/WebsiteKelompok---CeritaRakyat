@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerita Rakyat Indonesia</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="jquery.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header, nav, main, aside, footer {
+            padding: 15px;
+            border: 1px solid #ddd;
+            background: #f9f9f9;
+        }
+        header {
+            text-align: center;
+            background: #333;
+            color: white;
+        }
+        nav {
+            background: #444;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        .container {
+            display: flex;
+            flex: 1;
+            max-width: 1200px;
+            margin: 20px auto;
+        }
+        main {
+            flex: 3;
+            margin-right: 20px;
+        }
+        aside {
+            flex: 1;
+            background: #eee;
+        }
+        aside a {
+            display: block;
+            margin: 10px 0;
+            text-decoration: none;
+            color: #333;
+        }
+        aside img {
+            width: 100px;
+            height: auto;
+            border-radius: 5px;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+        footer {
+            text-align: center;
+            background: #333;
+            color: white;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cerita Rakyat Indonesia</h1>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html" name="main">Beranda</a></li>
+            <li><a href="tentang.html" name="main">Tentang</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+    
+    <div class="container">
+    <main>
+        <section>
+            <h2>Tentang Website Ini</h2>
+            <p>Website ini berisi kumpulan cerita rakyat Indonesia yang sarat dengan nilai moral dan budaya.
+                <br>Mari kita lestarikan warisan budaya kita!</p>
+        </section>
+    </main>
+        
+    <aside>
+        <h3>Pilih Cerita Rakyat : </h3>
+            <p>
+                <a href="malinkundang.html" target="main">
+                    <img src="malinkundang.jpeg" alt="Malin Kundang">
+                    Malin Kundang
+                </a>
+                <a href="timunmas.html" target="main">
+                    <img src="timunmas.jpeg" alt="Timun Emas">
+                    Timun Emas
+                </a>
+                <a href="batumenangis.html" target="main">
+                    <img src="batumenangis.jpeg" alt="Legenda Batu Menangis">
+                    Legenda Batu Menangis
+                </a>
+            </p>
+    </aside>
+    </div>
+    
+    <footer>
+        <p>&copy; 2025 Cerita Rakyat Indonesia. Semua Hak Dilindungi.</p>
+    </footer>
+</body>
+</html>
